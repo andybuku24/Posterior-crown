@@ -1,0 +1,773 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Posterior Crown Aesthetic Customizer (Mockup)&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg: #0b0f17;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel: rgba(255,255,255,.06);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--panel2: rgba(255,255,255,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--text: rgba(255,255,255,.92);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted: rgba(255,255,255,.68);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--stroke: rgba(255,255,255,.18);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--shadow: 0 18px 50px rgba(0,0,0,.45);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--radius2: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--focus: rgba(140, 182, 255, .55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--good: rgba(118, 231, 170, .85);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--warn: rgba(255, 186, 120, .85);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(1200px 900px at 20% 10%, rgba(120,170,255,.12), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>radial-gradient(900px 700px at 90% 30%, rgba(255,170,120,.10), transparent 55%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>radial-gradient(800px 800px at 60% 120%, rgba(140,255,210,.08), transparent 60%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>var(--bg);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:stretch;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 28px 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing:border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: min(1200px, 100%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1.1fr .9fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 980px){ .wrap{ grid-template-columns: 1fr; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>header{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-column: 1 / -1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:flex-end;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 6px 4px 2px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.title{ display:flex; flex-direction:column; gap: 6px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{ margin:0; font-size: 20px; letter-spacing: .2px; font-weight: 720; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.sub{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 13px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.35;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>max-width: 72ch;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pillbar{ display:flex; gap: 10px; flex-wrap: wrap; justify-content:flex-end; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.pill{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--stroke);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 9px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 6px 18px rgba(0,0,0,.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.dot{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 9px; height: 9px; border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.35);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 0 0 3px rgba(255,255,255,.08);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid var(--stroke);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: var(--shadow);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card .cardhead{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 16px 16px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-bottom: 1px solid rgba(255,255,255,.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card .cardhead h2{ margin:0; font-size: 14px; font-weight: 700; letter-spacing:.2px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card .cardhead .hint{ font-size: 12px; color: var(--muted); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card .body{ padding: 16px; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.previewWrap{ display:grid; grid-template-rows: auto 1fr auto; gap: 14px; padding: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stage{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(700px 420px at 50% 35%, rgba(255,255,255,.10), rgba(255,255,255,.02) 60%, transparent 70%),</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.0));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: var(--radius);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 14px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content:center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-height: 420px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.stage::after{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>content:"";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset:-40%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: conic-gradient(from 180deg at 50% 50%,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rgba(255,255,255,.00), rgba(255,255,255,.04), rgba(255,255,255,.00),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>rgba(255,255,255,.03), rgba(255,255,255,.00));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: spin 11s linear infinite;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>filter: blur(22px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: .8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes spin{ to{ transform: rotate(360deg); } }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>svg{ width: min(520px, 100%); height: auto; position:relative; z-index:1; filter: drop-shadow(0 18px 30px rgba(0,0,0,.55)); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.legend{ display:flex; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 12px; align-items:center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.chip{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex; align-items:center; gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 8px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,.12);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.04);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.swatch{ width: 12px; height: 12px; border-radius: 4px; border: 1px solid rgba(255,255,255,.24); background: rgba(255,255,255,.2); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{ display:grid; grid-template-columns: 1fr; gap: 12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.row{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>grid-template-columns: 1fr;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: var(--radius2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,.10);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: rgba(255,255,255,.04);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>label{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content:space-between;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items:baseline;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.value{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(255,255,255,.84);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-variant-numeric: tabular-nums;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.help{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: -2px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: rgba(255,255,255,.55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.35;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select, input[type="range"]{ width: 100%; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>appearance:none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-appearance:none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,.14);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>outline:none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 8px 20px rgba(0,0,0,.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>select:focus{ box-shadow: 0 0 0 4px var(--focus), 0 10px 22px rgba(0,0,0,.25); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>input[type="range"]{ accent-color: rgba(155,205,255,.95); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.actions{ display:flex; gap: 10px; flex-wrap: wrap; margin-top: 2px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,.14);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 999px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.05));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--text);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 10px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 650;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow: 0 10px 26px rgba(0,0,0,.28);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform .08s ease, filter .12s ease;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button:hover{ filter: brightness(1.08); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>button:active{ transform: translateY(1px) scale(.99); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ghost{ background: rgba(255,255,255,.03); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.summary{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-top: 1px solid rgba(255,255,255,.08);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding-top: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: var(--muted);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 12px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>line-height: 1.35;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.summary strong{ color: rgba(255,255,255,.90); font-weight:700; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.note{ margin-top: 10px; font-size: 12px; color: rgba(255,255,255,.62); }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.ok{ color: rgba(118, 231, 170, .85); font-weight: 700; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="title"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Posterior Crown Aesthetic Customizer&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="sub"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>Select your aesthetic preferences and preview the crown instantly.</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;strong&gt;Glaze is applied as a standard finishing step&lt;/strong&gt; (not a selectable option).</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="pillbar" aria-label="status"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;&lt;span class="dot" id="statusDot"&gt;&lt;/span&gt;&lt;span id="statusText"&gt;Live Preview&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pill"&gt;&lt;span class="dot" style="background:rgba(255,255,255,.28)"&gt;&lt;/span&gt;&lt;span&gt;Posterior Crown&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="card" aria-label="preview"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cardhead"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Virtual Crown Preview&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hint"&gt;Adjust settings → watch the crown update.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="previewWrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="stage"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;svg viewBox="0 0 520 520" role="img" aria-label="Posterior crown visualization"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;defs&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;radialGradient id="baseGrad" cx="50%" cy="40%" r="60%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#f4f0e6" stop-opacity="1"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="55%" stop-color="#e6ddce" stop-opacity="1"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#cfc1ad" stop-opacity="1"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/radialGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;radialGradient id="vignette" cx="50%" cy="45%" r="70%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="55%" stop-color="#000" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#000" stop-opacity=".25"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/radialGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;radialGradient id="highlightGrad" cx="45%" cy="35%" r="55%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#ffffff" stop-opacity=".9"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="40%" stop-color="#ffffff" stop-opacity=".35"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#ffffff" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/radialGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;radialGradient id="orangeStainGrad" cx="50%" cy="52%" r="52%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#ff9a2e" stop-opacity=".55"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="60%" stop-color="#ff9a2e" stop-opacity=".18"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#ff9a2e" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/radialGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;radialGradient id="brownStainGrad" cx="50%" cy="60%" r="58%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#5b3a24" stop-opacity=".55"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="65%" stop-color="#5b3a24" stop-opacity=".16"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#5b3a24" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/radialGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;linearGradient id="gingivalGrad" x1="0" y1="0" x2="0" y2="1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#d7b08a" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="62%" stop-color="#d7b08a" stop-opacity=".55"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#b9785d" stop-opacity=".8"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/linearGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="0%" stop-color="#fff" stop-opacity=".18"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="35%" stop-color="#fff" stop-opacity=".06"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;stop offset="100%" stop-color="#fff" stop-opacity="0"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/linearGradient&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;feGaussianBlur stdDeviation="3"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/filter&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;filter id="microTexture" x="-10%" y="-10%" width="120%" height="120%"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3" result="noise"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;feColorMatrix type="matrix" values="</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>1 0 0 0 0</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>0 1 0 0 0</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>0 0 1 0 0</p>
+<p class="p1"><span class="Apple-converted-space">                  </span>0 0 0 .06 0" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;feComposite operator="in" in2="noise"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;/filter&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/defs&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path id="crownOutline"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>d="M260 58</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C360 60 432 132 450 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C470 334 410 430 310 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C280 466 240 466 210 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C110 430 50 334 70 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C88 132 160 60 260 58Z"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fill="url(#baseGrad)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>stroke="rgba(255,255,255,.18)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>stroke-width="2"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path</p>
+<p class="p1"><span class="Apple-converted-space">              </span>d="M260 58</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C360 60 432 132 450 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C470 334 410 430 310 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C280 466 240 466 210 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C110 430 50 334 70 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C88 132 160 60 260 58Z"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fill="rgba(255,255,255,.02)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>filter="url(#microTexture)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>opacity=".9"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;g id="anatomy" opacity=".55"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M170 188 C210 160 250 160 290 188 C330 216 360 250 350 292 C340 338 300 362 260 362 C220 362 180 338 170 292 C160 250 130 216 170 188Z"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fill="rgba(0,0,0,.06)" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M260 142 C245 170 245 198 260 220 C275 198 275 170 260 142Z"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fill="rgba(0,0,0,.07)" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M208 250 C232 235 250 240 260 255 C270 240 288 235 312 250 C297 278 282 295 260 302 C238 295 223 278 208 250Z"</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>fill="rgba(0,0,0,.06)" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M160 270 C185 292 210 306 238 315" stroke="rgba(0,0,0,.13)" stroke-width="5" stroke-linecap="round" fill="none" opacity=".22"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M360 270 C335 292 310 306 282 315" stroke="rgba(0,0,0,.13)" stroke-width="5" stroke-linecap="round" fill="none" opacity=".22"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M212 170 C190 195 182 216 176 238" stroke="rgba(0,0,0,.10)" stroke-width="6" stroke-linecap="round" fill="none" opacity=".20"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path d="M308 170 C330 195 338 216 344 238" stroke="rgba(0,0,0,.10)" stroke-width="6" stroke-linecap="round" fill="none" opacity=".20"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/g&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;g id="stains"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path id="orangeStain"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>d="M170 188 C210 160 250 160 290 188 C330 216 360 250 350 292 C340 338 300 362 260 362 C220 362 180 338 170 292 C160 250 130 216 170 188Z"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>fill="url(#orangeStainGrad)" opacity="0.22" filter="url(#softBlur)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;path id="brownStain"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>d="M208 250 C232 235 250 240 260 255 C270 240 288 235 312 250 C297 278 282 295 260 302 C238 295 223 278 208 250Z"</p>
+<p class="p1"><span class="Apple-converted-space">                </span>fill="url(#brownStainGrad)" opacity="0.18" filter="url(#softBlur)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/g&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path id="gingivalRing"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>d="M260 70</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C350 72 414 136 430 222</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C446 312 396 396 314 422</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C284 432 236 432 206 422</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C124 396 74 312 90 222</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C106 136 170 72 260 70Z"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fill="url(#gingivalGrad)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>opacity="0.20"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;g id="highlights" opacity="0.28"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="180" cy="188" r="58" fill="url(#highlightGrad)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="340" cy="188" r="58" fill="url(#highlightGrad)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="260" cy="148" r="56" fill="url(#highlightGrad)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="220" cy="312" r="52" fill="url(#highlightGrad)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;circle cx="300" cy="312" r="52" fill="url(#highlightGrad)"/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/g&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path id="sheenLayer"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>d="M135 150</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C180 105 240 90 286 98</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C320 104 346 118 372 142</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C330 132 290 132 248 148</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C210 162 176 180 152 206</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C132 226 120 250 114 280</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C110 218 108 178 135 150Z"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fill="url(#sheen)"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>opacity=".55"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;path</p>
+<p class="p1"><span class="Apple-converted-space">              </span>d="M260 58</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C360 60 432 132 450 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C470 334 410 430 310 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C280 466 240 466 210 458</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C110 430 50 334 70 226</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>C88 132 160 60 260 58Z"</p>
+<p class="p1"><span class="Apple-converted-space">              </span>fill="url(#vignette)" opacity=".35"</p>
+<p class="p1"><span class="Apple-converted-space">            </span>/&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/svg&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="legend" aria-label="legend"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chip"&gt;&lt;span class="swatch" id="swBase"&gt;&lt;/span&gt;Base Shade&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chip"&gt;&lt;span class="swatch" id="swGingival"&gt;&lt;/span&gt;Gingival Tint&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chip"&gt;&lt;span class="swatch" id="swOrange"&gt;&lt;/span&gt;Occlusal Orange&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chip"&gt;&lt;span class="swatch" id="swBrown"&gt;&lt;/span&gt;Occlusal Brown&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="chip"&gt;&lt;span class="swatch" id="sw3d"&gt;&lt;/span&gt;Cusp Highlights (3D Pop)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="note"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;span class="ok"&gt;Glaze&lt;/span&gt; is automatically applied as part of finishing and is not selected here.</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;aside class="card" aria-label="controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="cardhead"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;Doctor Controls&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="hint"&gt;Simple inputs, natural-looking output.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="body"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="grid"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="shade"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Base Shade</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="shadeVal"&gt;A2&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="help"&gt;Overall tooth shade (foundation).&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="shade"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="A1"&gt;A1 (High Value)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="A2" selected&gt;A2&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="A3"&gt;A3&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="A3.5"&gt;A3.5&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="B1"&gt;B1 (Bright)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="B2"&gt;B2&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="C2"&gt;C2 (Cooler)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="D2"&gt;D2 (Warmer)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="gingivalShade"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Gingival Tint</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="gingivalShadeVal"&gt;Natural&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="help"&gt;Adds warmth near the margin for a more lifelike transition.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="gingivalShade"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="none"&gt;None&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="natural" selected&gt;Natural&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="warm"&gt;Warm&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="deep"&gt;Deep&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="gingivalIntensity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Gingival Tint Amount</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="gingivalIntensityVal"&gt;20%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="gingivalIntensity" type="range" min="0" max="60" value="20" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Occlusal Stains</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="occlusalLabel"&gt;Balanced&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="help"&gt;Adds depth in grooves and fossae. Keep subtle for the most natural look.&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="orangeIntensity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Orange (Warm depth)</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="orangeIntensityVal"&gt;22%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="orangeIntensity" type="range" min="0" max="65" value="22" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="brownIntensity"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Brown (Fissure depth)</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="brownIntensityVal"&gt;18%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="brownIntensity" type="range" min="0" max="65" value="18" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="row"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="effects3d"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Cusp Highlights (3D Pop)</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="effects3dVal"&gt;28%&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="help"&gt;Brightens high points for a clean, natural 3D effect.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;input id="effects3d" type="range" min="0" max="70" value="28" /&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label for="effectsStyle"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>Highlight Style</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;span class="value" id="effectsStyleVal"&gt;Diffuse&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;select id="effectsStyle"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="diffuse" selected&gt;Diffuse (Natural)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="crisp"&gt;Crisp (Sharper)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">              </span>&lt;option value="minimal"&gt;Minimal (Subtle)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="actions"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="btnReset" class="ghost" type="button"&gt;Reset&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="btnRandom" type="button"&gt;Surprise Me&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;button id="btnCopy" type="button"&gt;Copy Settings&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="summary" aria-label="summary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div&gt;&lt;strong&gt;Lab Instructions Preview&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="rxText"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="note"&gt;(Mockup) This can become the “script” sent with the order.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/aside&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const $ = (id) =&gt; document.getElementById(id);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const SHADE_MAP = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"A1": { light:"#f7f4ec", mid:"#efe7db", dark:"#d9cbb7" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"A2": { light:"#f4f0e6", mid:"#e6ddce", dark:"#cfc1ad" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"A3": { light:"#efe7db", mid:"#d9cbb7", dark:"#bda88e" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"A3.5": { light:"#eadfce", mid:"#cebba0", dark:"#a98b6d" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"B1": { light:"#f8f6f0", mid:"#efeae0", dark:"#d8cfbe" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"B2": { light:"#f2eee4", mid:"#e2d8c9", dark:"#c6b49f" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"C2": { light:"#f0efe9", mid:"#dcd7cb", dark:"#bdb6a7" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"D2": { light:"#f2eadb", mid:"#decdb6", dark:"#be9d7c" }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const GINGIVAL_TONE = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"none": <span class="Apple-converted-space">  </span>{ top:"#d7b08a", bottom:"#b9785d", hueHint:"#00000000" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"natural":{ top:"#d7b08a", bottom:"#b9785d", hueHint:"#c78e6a" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"warm": <span class="Apple-converted-space">  </span>{ top:"#e0aa77", bottom:"#c36e4b", hueHint:"#e19b6a" },</p>
+<p class="p1"><span class="Apple-converted-space">      </span>"deep": <span class="Apple-converted-space">  </span>{ top:"#d18f62", bottom:"#a8563c", hueHint:"#c26f4e" }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const state = {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>shade: "A2",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalShade: "natural",</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalIntensity: 20,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>orangeIntensity: 22,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brownIntensity: 18,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effects3d: 28,</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effectsStyle: "diffuse"</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const baseGradStops = Array.from(document.querySelectorAll("#baseGrad stop"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalGradStops = Array.from(document.querySelectorAll("#gingivalGrad stop"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalRing = $("gingivalRing");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const orangeStain = $("orangeStain");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const brownStain = $("brownStain");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const highlights = $("highlights");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const anatomy = $("anatomy");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const shadeSel = $("shade");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalShadeSel = $("gingivalShade");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalIntensity = $("gingivalIntensity");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const orangeIntensity = $("orangeIntensity");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const brownIntensity = $("brownIntensity");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const effects3d = $("effects3d");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const effectsStyle = $("effectsStyle");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const shadeVal = $("shadeVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalShadeVal = $("gingivalShadeVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const gingivalIntensityVal = $("gingivalIntensityVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const orangeIntensityVal = $("orangeIntensityVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const brownIntensityVal = $("brownIntensityVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const effects3dVal = $("effects3dVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const effectsStyleVal = $("effectsStyleVal");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const occlusalLabel = $("occlusalLabel");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const swBase = $("swBase");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const swGingival = $("swGingival");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const swOrange = $("swOrange");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const swBrown = $("swBrown");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sw3d = $("sw3d");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const rxText = $("rxText");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const statusDot = $("statusDot");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const statusText = $("statusText");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function pct(n){ return `${Math.round(n)}%`; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setBaseGradient(shade){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const p = SHADE_MAP[shade] || SHADE_MAP["A2"];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>baseGradStops[0].setAttribute("stop-color", p.light);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>baseGradStops[1].setAttribute("stop-color", p.mid);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>baseGradStops[2].setAttribute("stop-color", p.dark);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>swBase.style.background = p.mid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setGingival(shadeKey, intensity){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const t = GINGIVAL_TONE[shadeKey] || GINGIVAL_TONE["natural"];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalGradStops[0].setAttribute("stop-color", t.top);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalGradStops[1].setAttribute("stop-color", t.top);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalGradStops[2].setAttribute("stop-color", t.bottom);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const op = Math.max(0, Math.min(1, intensity / 100));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalRing.setAttribute("opacity", op.toFixed(2));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>swGingival.style.background = t.hueHint || t.bottom;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function setStains(orangePct, brownPct){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>orangeStain.setAttribute("opacity", (orangePct/100).toFixed(2));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brownStain.setAttribute("opacity", (brownPct/100).toFixed(2));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>swOrange.style.background = "#ff9a2e";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>swBrown.style.background = "#5b3a24";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const sum = orangePct + brownPct;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>occlusalLabel.textContent =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sum === 0 ? "None" :</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sum &lt; 35 ? "Light" :</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sum &lt; 70 ? "Balanced" : "Bold";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function set3DEffects(valPct, style){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const op = Math.max(0, Math.min(1, valPct/100));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>highlights.setAttribute("opacity", op.toFixed(2));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if(style === "diffuse"){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>anatomy.setAttribute("opacity", ".55");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.background = "#ffffff";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.opacity = ".85";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else if(style === "crisp"){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>anatomy.setAttribute("opacity", ".62");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.background = "#ffffff";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.opacity = "1";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>anatomy.setAttribute("opacity", ".50");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.background = "#ffffff";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>sw3d.style.opacity = ".55";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateLabels(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>shadeVal.textContent = state.shade;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalShadeVal.textContent =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.gingivalShade === "none" ? "None" :</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.gingivalShade.charAt(0).toUpperCase() + state.gingivalShade.slice(1);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalIntensityVal.textContent = pct(state.gingivalIntensity);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>orangeIntensityVal.textContent = pct(state.orangeIntensity);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brownIntensityVal.textContent = pct(state.brownIntensity);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effects3dVal.textContent = pct(state.effects3d);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effectsStyleVal.textContent =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.effectsStyle === "diffuse" ? "Diffuse" :</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.effectsStyle === "crisp" ? "Crisp" : "Minimal";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateSummary(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const gingivalLine =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.gingivalShade === "none" || state.gingivalIntensity === 0</p>
+<p class="p1"><span class="Apple-converted-space">          </span>? "Gingival tint: none"</p>
+<p class="p1"><span class="Apple-converted-space">          </span>: `Gingival tint: ${state.gingivalShade} @ ${pct(state.gingivalIntensity)}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const stainsLine =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>(state.orangeIntensity === 0 &amp;&amp; state.brownIntensity === 0)</p>
+<p class="p1"><span class="Apple-converted-space">          </span>? "Occlusal stains: none"</p>
+<p class="p1"><span class="Apple-converted-space">          </span>: `Occlusal stains: Orange ${pct(state.orangeIntensity)}, Brown ${pct(state.brownIntensity)}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const effectsLine =</p>
+<p class="p1"><span class="Apple-converted-space">        </span>state.effects3d === 0</p>
+<p class="p1"><span class="Apple-converted-space">          </span>? "Cusp highlights (3D Pop): off"</p>
+<p class="p1"><span class="Apple-converted-space">          </span>: `Cusp highlights (3D Pop): ${pct(state.effects3d)} (${effectsStyleVal.textContent})`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>rxText.innerHTML = `</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;Base shade:&lt;/strong&gt; ${state.shade}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;${gingivalLine}&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;${stainsLine}&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;&lt;strong&gt;${effectsLine}&lt;/strong&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="note"&gt;&lt;strong&gt;Finish:&lt;/strong&gt; Standard glaze (automatic)&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function flashStatus(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statusDot.style.background = "rgba(118, 231, 170, .95)";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>statusText.textContent = "Updated";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>clearTimeout(flashStatus._t);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flashStatus._t = setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>statusDot.style.background = "rgba(255,255,255,.35)";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>statusText.textContent = "Live Preview";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}, 550);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function render(){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setBaseGradient(state.shade);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setGingival(state.gingivalShade, state.gingivalIntensity);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setStains(state.orangeIntensity, state.brownIntensity);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>set3DEffects(state.effects3d, state.effectsStyle);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateLabels();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>updateSummary();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flashStatus();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>shadeSel.addEventListener("change", (e) =&gt; { state.shade = e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gingivalShadeSel.addEventListener("change", (e) =&gt; { state.gingivalShade = e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gingivalIntensity.addEventListener("input", (e) =&gt; { state.gingivalIntensity = +e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>orangeIntensity.addEventListener("input", (e) =&gt; { state.orangeIntensity = +e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>brownIntensity.addEventListener("input", (e) =&gt; { state.brownIntensity = +e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>effects3d.addEventListener("input", (e) =&gt; { state.effects3d = +e.target.value; render(); });</p>
+<p class="p1"><span class="Apple-converted-space">    </span>effectsStyle.addEventListener("change", (e) =&gt; { state.effectsStyle = e.target.value; render(); });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>$("btnReset").addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Object.assign(state, {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>shade: "A2",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gingivalShade: "natural",</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gingivalIntensity: 20,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>orangeIntensity: 22,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>brownIntensity: 18,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>effects3d: 28,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>effectsStyle: "diffuse"</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">      </span>shadeSel.value = state.shade;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalShadeSel.value = state.gingivalShade;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalIntensity.value = state.gingivalIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>orangeIntensity.value = state.orangeIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brownIntensity.value = state.brownIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effects3d.value = state.effects3d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effectsStyle.value = state.effectsStyle;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>$("btnRandom").addEventListener("click", () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const shades = Object.keys(SHADE_MAP);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const ging = Object.keys(GINGIVAL_TONE);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const styles = ["diffuse","crisp","minimal"];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.shade = shades[Math.floor(Math.random()*shades.length)];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.gingivalShade = ging[Math.floor(Math.random()*ging.length)];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.gingivalIntensity = Math.floor(Math.random()*45);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.orangeIntensity = Math.floor(Math.random()*55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.brownIntensity = Math.floor(Math.random()*55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.effects3d = Math.floor(Math.random()*55);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>state.effectsStyle = styles[Math.floor(Math.random()*styles.length)];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>shadeSel.value = state.shade;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalShadeSel.value = state.gingivalShade;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gingivalIntensity.value = state.gingivalIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>orangeIntensity.value = state.orangeIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>brownIntensity.value = state.brownIntensity;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effects3d.value = state.effects3d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>effectsStyle.value = state.effectsStyle;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>$("btnCopy").addEventListener("click", async () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const payload = {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>shade: state.shade,</p>
+<p class="p1"><span class="Apple-converted-space">        </span>gingivalTint: { shade: state.gingivalShade, amount: state.gingivalIntensity },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>occlusalStains: { orange: state.orangeIntensity, brown: state.brownIntensity },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>cuspHighlights3DPop: { amount: state.effects3d, style: state.effectsStyle },</p>
+<p class="p1"><span class="Apple-converted-space">        </span>finish: "standard glaze (automatic)"</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>await navigator.clipboard.writeText(JSON.stringify(payload, null, 2));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>statusDot.style.background = "rgba(255, 186, 120, .95)";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>statusText.textContent = "Settings copied";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; render(), 700);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} catch(e){</p>
+<p class="p1"><span class="Apple-converted-space">        </span>alert("Copy failed in this browser context.\n\n" + JSON.stringify(payload, null, 2));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
